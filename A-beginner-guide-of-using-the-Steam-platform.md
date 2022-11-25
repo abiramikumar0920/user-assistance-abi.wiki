@@ -97,6 +97,12 @@ To purchase a game, you need to be logged into your Steam account
 3. Scroll down until you see an option "Add to Cart"
 4. Click on the "Add to Cart" button
 
+![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/addToCart.png)
+
+5. Then click on the "Purchase for myself" option
+
+
+
 
 
 
