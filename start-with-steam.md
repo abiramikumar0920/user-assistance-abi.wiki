@@ -6,7 +6,7 @@ In this topic you will learn how to get started with steam. Here are the feature
 
 2. [How to add friends](#How-to-add-friends)
 
-3. [How to search for game](#How-to-search-for-game)
+3. [How to search for games](#How-to-search-for-game)
 
 4. [How to add games to wish  list](#How-to-add-games-to-wish-list)
 
@@ -89,7 +89,7 @@ After successfully adding to wish list it will display this on the screen:
 
 You will now see the game in your wish list
 
-# How to purchase a game
+# How to purchase game
 
 ## Prerequisites
 To purchase a game, you need to be logged into your Steam account
