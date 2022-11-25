@@ -123,6 +123,14 @@ In order to start a game, you need to be logged into your Steam account and to o
 2. On the left side of the screen you see all of your games in your library. Select the game you wish to start
 3. Click on "Play"
 
+![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/playGame.jpg)
+
+The game will start.
+
+# Summary
+Thanks to Steam, you can enjoy a gaming experience on all major operating systems. New games are regularly added and if you still need convincing on whether or not a Steam account is worth it, here is an information graphic showing the number of games released on Steam in the years between 2014 and 2019.
+
+
 
 
 
