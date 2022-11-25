@@ -4,19 +4,9 @@
 
 
 # Title of my document
+Getting started with steam
 ## sub-title
-Here is my documentation.
-
-| column 1 | column 2 | column 3 | 
- --- | --- | --- 
-
-
-
-
-
-| col1 | col2 | col3 |
- --- | --- | --- 
-| col1 text | col2 text | col3 text |
+A beginner guide on using the steam platform.
 
 ![This is a bird](https://github.com/abiramikumar0920/user-assistance-abi/blob/998099e5c9a608a0a6e2a5e0f6b7e3f2d0f1e29e/9ACD695C-83A3-4F02-B337-7DABF746E3AC.jpeg)
 
