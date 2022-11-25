@@ -28,11 +28,11 @@ As a Steam user, you can add people as friends. This allows you to:
 * see what games they are playing
 * purchase games for them and many more options.
 
-# Prerequisites
+## Prerequisites
 
 To be able to add friends, you need to be logged into your Steam account.
 
-# Steps
+## Steps
 
 1. Open the Steam client.
 2. Click on the footer of the client menu, where it says "Friends & Chat".
@@ -53,6 +53,18 @@ To be able to add friends, you need to be logged into your Steam account.
 ![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/addAsFriend.jpg)
 
 Once you click on the button, a friend request will be sent to the user. They will have to accept it in order to become friends.
+
+# How to search for games
+
+## Prerequisites
+
+To be able to search for games, you need to be logged into your Steam account.
+
+## Steps
+
+1. Open the Steam client
+2. Go to the search field
+
 
 
 
