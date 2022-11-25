@@ -10,3 +10,11 @@ In this topic you will learn how to get started with steam. Here are the feature
 4.[How to add games to wish  list?](#How-to-add-games-to-wish-list?)
 
 5.[How to purchase game?](#How-to-purchase-game?)
+
+# What is Steam and what is it used for?
+
+Steam is a free cloud-based gaming library. It is an online platform which allows its users to:
+
+* purchase, play and discuss games
+* use any computer to play the games they have bought from their Steam accounts
+* store a large collection of games without using too much computer memory.
