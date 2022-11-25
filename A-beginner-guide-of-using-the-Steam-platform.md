@@ -65,8 +65,22 @@ To be able to search for games, you need to be logged into your Steam account.
 1. Open the Steam client
 2. Go to the search field
 
+![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/addFriendProfileName.png)
 
+3. Write the name of the game
+If the game is available in Steam, it will show up on the screen.
 
+# How to add games to wish list
 
+Adding a game to your wish list helps you keep track of all the games that you are interested in, but not ready to buy.
 
+## Prerequisites
+
+To add a game to your wish list, you need to be logged into your Steam account
+
+## Steps
+
+1. Search for the game you want to add to your wish list ( you can use [How to search for games](#How-to-search-for-games?) for reference 
+2. Select it to open its profile
+3. Click on the "Add to your wish list" button
 
