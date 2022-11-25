@@ -133,7 +133,7 @@ The game will start.
 # Summary
 Thanks to Steam, you can enjoy a gaming experience on all major operating systems. New games are regularly added and if you still need convincing on whether or not a Steam account is worth it, here is an information graphic showing the number of games released on Steam in the years between 2014 and 2019.
 
-
+![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/552623.png)
 
 ## Need help with something?
 
