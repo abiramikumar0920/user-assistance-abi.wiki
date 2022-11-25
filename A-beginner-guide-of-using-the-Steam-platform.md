@@ -11,7 +11,7 @@ In this topic you will learn how to get started with steam. Here are the feature
 
 5.[How to purchase game?](#How-to-purchase-game?)
 
-# What is Steam and what is it used for?
+# What is Steam and what is it used for
 
 Steam is a free cloud-based gaming library. It is an online platform which allows its users to:
 
@@ -27,11 +27,9 @@ As a Steam user, you can add people as friends. This allows you to:
 * send messages
 * see what games they are playing
 * purchase games for them and many more options.
-
 ## Prerequisites
 
 To be able to add friends, you need to be logged into your Steam account.
-
 ## Steps
 
 1. Open the Steam client.
@@ -57,11 +55,9 @@ Once you click on the button, a friend request will be sent to the user. They wi
 # How to search for games
 
 ## Prerequisites
-
 To be able to search for games, you need to be logged into your Steam account.
 
 ## Steps
-
 1. Open the Steam client
 2. Go to the search field
 
@@ -75,18 +71,35 @@ If the game is available in Steam, it will show up on the screen.
 Adding a game to your wish list helps you keep track of all the games that you are interested in, but not ready to buy.
 
 ## Prerequisites
-
 To add a game to your wish list, you need to be logged into your Steam account
 
 ## Steps
-
-1. Search for the game you want to add to your wish list ( you can use [How to search for games](#How-to-search-for-games?) for reference)
+1. Search for the game you want to add to your wish list ( you can use [How to search for games](#How-to-search-for-games) for reference)
 2. Select it to open its profile
 3. Click on the "Add to your wish list" button
 
 ![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/addToWishlist.png)
 
 After successfully adding to wish list it will display this on the screen:
+
+![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/addedToWishlist.jpg)
+
+You will now see the game in your wish list
+
+# How to purchase a game
+
+## Prerequisites
+To purchase a game, you need to be logged into your Steam account
+
+## Steps
+1. Search for the game you want to purchase (You can use [How to search for games](#How-to-search-for-games) for reference
+2. Select it to open its profile
+3. Scroll down until you see an option "Add to Cart"
+4. Click on the "Add to Cart" button
+
+
+
+
 
 
 
