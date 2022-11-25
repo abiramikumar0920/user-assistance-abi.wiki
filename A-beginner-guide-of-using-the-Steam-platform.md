@@ -18,3 +18,22 @@ Steam is a free cloud-based gaming library. It is an online platform which allow
 * purchase, play and discuss games
 * use any computer to play the games they have bought from their Steam accounts
 * store a large collection of games without using too much computer memory.
+
+# How to add friends
+
+As a Steam user, you can add people as friends. This allows you to:
+
+* see when they are online
+* send messages
+* see what games they are playing
+* purchase games for them and many more options.
+
+# Prerequisites
+
+To be able to add friends, you need to be logged into your Steam account.
+
+# Steps
+
+* Open the Steam client.
+* Click on the footer of the client menu, where it says "Friends&Chat".
+
