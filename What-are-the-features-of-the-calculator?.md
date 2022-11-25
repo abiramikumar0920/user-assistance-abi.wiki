@@ -1,7 +1,7 @@
 ### Summary 
-Here you will find the features provided by the calculator.
+Here you will find the features provided by the Calculator.
 ### Detailed overview
-you can use the calculator to:
+you can use the Calculator to:
 
 * Sum up numbers
 * Divide numbers
