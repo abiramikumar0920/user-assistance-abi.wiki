@@ -10,13 +10,3 @@ In this topic you will learn how to get started with steam. Here are the feature
 4.[How to add games to wish  list?](#How-to-add-games-to-wish-list?)
 
 5.[How to purchase game?](#How-to-purchase-game?)
-
-
-### Detailed overview
-
-* Sum up numbers
-* Divide numbers
-* Multiply numbers…
-
-Calculator app comes in various flavours, depending on your needs:
-- Basics… etc.
