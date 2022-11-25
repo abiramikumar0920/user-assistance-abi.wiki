@@ -95,7 +95,7 @@ You will now see the game in your wish list
 To purchase a game, you need to be logged into your Steam account
 
 ## Steps
-1. Search for the game you want to purchase (You can use [How to search for games](#How-to-search-for-games) for reference
+1. Search for the game you want to purchase (You can use [How to search for games](#How-to-search-for-games) for reference)
 2. Select it to open its profile
 3. Scroll down until you see an option "Add to Cart"
 4. Click on the "Add to Cart" button
