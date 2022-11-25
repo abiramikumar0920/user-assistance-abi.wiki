@@ -1,3 +1,4 @@
+# A beginner guide on using the Steam platform
 
 In this topic you will learn how to get started with steam. Here are the features this guide is going to cover:
 
