@@ -50,6 +50,10 @@ To be able to add friends, you need to be logged into your Steam account.
 5. After input, press Enter. It will display users found with that username
 6. When you find your friend, click on the "Add as Friend" button.
 
+![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/addAsFriend.jpg)
+
+Once you click on the button, a friend request will be sent to the user. They will have to accept it in order to become friends.
+
 
 
 
