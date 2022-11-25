@@ -101,6 +101,29 @@ To purchase a game, you need to be logged into your Steam account
 
 5. Then click on the "Purchase for myself" option
 
+![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/purchase.png)
+
+It will redirect you to the Payment Info screen.
+
+6. Select your payment method and input the required information
+7. Click on "Continue"
+8. Check the box "I agree to the terms and conditions"
+9. Click on "Purchase"
+
+A "Thank you for your purchase" screen appears, telling you that an email confirmation of your purchase has been sent to you.
+
+# How to start a game
+
+## Prerequisites
+In order to start a game, you need to be logged into your Steam account and to own at least one game.
+
+
+## Steps
+1. Click on "Library"
+2. On the left side of the screen you see all of your games in your library. Select the game you wish to start
+3. Click on "Play"
+
+
 
 
 
