@@ -1,4 +1,4 @@
-### Summary 
+
 In this topic you will learn how to get started with steam. Here are the features this guide is going to cover:
 
 1.[what is steam?](#What-is-steam?) 
