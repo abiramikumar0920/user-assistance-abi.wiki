@@ -6,7 +6,7 @@ In this topic you will learn how to get started with steam. Here are the feature
 
 2. [How to add friends](#How-to-add-friends)
 
-3. [How to search for games](#How-to-search-for-game)
+3. [How to search for games](#How-to-search-for-games)
 
 4. [How to add games to wish  list](#How-to-add-games-to-wish-list)
 
