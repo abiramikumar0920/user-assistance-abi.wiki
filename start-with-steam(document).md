@@ -37,22 +37,10 @@ To be able to add friends, you need to be logged into your Steam account.
 
 1. Open the Steam client.
 2. Click on the footer of the client menu, where it says "Friends & Chat".
-
-![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/steamFooter.png)
-
 3. Click on the add friend icon.
-
-![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/addFriend.jpg)
-
 4. You will be redirected to the Add Friends Menu, where you can input your friend's profile name.
-
-![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/addFriendProfileName.png)
-
-5. After input, press Enter. It will display users found with that username
+5. After input, press Enter. It will display users found with that username.
 6. When you find your friend, click on the "Add as Friend" button.
-
-![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/addAsFriend.jpg)
-
 Once you click on the button, a friend request will be sent to the user. They will have to accept it in order to become friends.
 
 # How to search for games
@@ -63,9 +51,6 @@ To be able to search for games, you need to be logged into your Steam account.
 ## Steps
 1. Open the Steam client
 2. Go to the search field
-
-![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/addFriendProfileName.png)
-
 3. Write the name of the game
 If the game is available in Steam, it will show up on the screen.
 
@@ -79,13 +64,7 @@ To add a game to your wish list, you need to be logged into your Steam account
 ## Steps
 1. Search for the game you want to add to your wish list ( you can use [How to search for games](#How-to-search-for-games) for reference)
 2. Select it to open its profile
-3. Click on the "Add to your wish list" button
-
-![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/addToWishlist.png)
-
-After successfully adding to wish list it will display this on the screen:
-
-![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/addedToWishlist.jpg)
+3. Click on the "Add to your wish list" button.
 
 You will now see the game in your wish list
 
@@ -99,12 +78,7 @@ To purchase a game, you need to be logged into your Steam account
 2. Select it to open its profile
 3. Scroll down until you see an option "Add to Cart"
 4. Click on the "Add to Cart" button
-
-![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/addToCart.png)
-
 5. Then click on the "Purchase for myself" option
-
-![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/purchase.png)
 
 It will redirect you to the Payment Info screen.
 
@@ -126,14 +100,11 @@ In order to start a game, you need to be logged into your Steam account and to o
 2. On the left side of the screen you see all of your games in your library. Select the game you wish to start
 3. Click on "Play"
 
-![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/playGame.jpg)
-
 The game will start.
 
 # Summary
 Thanks to Steam, you can enjoy a gaming experience on all major operating systems. New games are regularly added and if you still need convincing on whether or not a Steam account is worth it, here is an information graphic showing the number of games released on Steam in the years between 2014 and 2019.
 
-![](https://github.com/abiramikumar0920/user-assistance-abi/blob/main/552623.png)
 
 ## Need help with something?
 
