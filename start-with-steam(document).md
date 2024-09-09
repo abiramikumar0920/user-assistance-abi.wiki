@@ -89,7 +89,7 @@ It will redirect you to the Payment Info screen.
 
 A "Thank you for your purchase" screen appears, telling you that an email confirmation of your purchase has been sent to you.
 
-# How to start a game
+# How to start game
 
 ## Prerequisites
 In order to start a game, you need to be logged into your Steam account and to own at least one game.
